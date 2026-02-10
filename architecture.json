@@ -1,0 +1,77 @@
+{
+  "book_id": "soviet-dissident-satirical-prose-power-corruption",
+  "title": "The Alchemy of Tongue",
+  "tagline": "In a world where radiators hold political consciousness and silence is a cornerstone, one man's absurd struggle against a capricious system reveals the corrosive humor of survival.",
+  "target_words": 67646,
+  "actual_words": 67646,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Bureaucracy of the Mundane",
+    "Language as Subversion and Control",
+    "The Absurdity of Survival",
+    "The Corrosion of the Individual Spirit"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Guilt of Selective Heat",
+      "words": 5637
+    },
+    {
+      "ch": 2,
+      "title": "A Queue for Dignity",
+      "words": 5637
+    },
+    {
+      "ch": 3,
+      "title": "The Alchemy of Tongue",
+      "words": 5637
+    },
+    {
+      "ch": 4,
+      "title": "A Name Like Lead Pamphlets",
+      "words": 5637
+    },
+    {
+      "ch": 5,
+      "title": "The Pregnant Administrative Silence",
+      "words": 5637
+    },
+    {
+      "ch": 6,
+      "title": "A Reward of Cold Wax",
+      "words": 5637
+    },
+    {
+      "ch": 7,
+      "title": "The Circulatory System of Secrets",
+      "words": 5637
+    },
+    {
+      "ch": 8,
+      "title": "Victory as Creeping Frostbite",
+      "words": 5637
+    },
+    {
+      "ch": 9,
+      "title": "The Hum of Solved Machines",
+      "words": 5637
+    },
+    {
+      "ch": 10,
+      "title": "Reintegration Through Glycerin",
+      "words": 5637
+    },
+    {
+      "ch": 11,
+      "title": "The Cornerstone of Silence",
+      "words": 5637
+    },
+    {
+      "ch": 12,
+      "title": "On the Innocence of Relics",
+      "words": 5637
+    }
+  ]
+}
